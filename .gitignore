@@ -3,3 +3,8 @@ dist
 .env
 
 .vercel
+
+# 舊 Vercel 專案連結備份(不進版控)
+.vercel.old-project-backup
+
+.env*

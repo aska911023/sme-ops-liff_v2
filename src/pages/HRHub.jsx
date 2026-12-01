@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { supabase } from '../lib/supabase'
 import FontSizeControl from '../components/FontSizeControl'
+import LangSwitch from '../components/LangSwitch'
 
 // 員工選單分群（每個 group 一行 sub-header + grid）
 const MENU_GROUPS = [
@@ -178,9 +179,13 @@ export default function HRHub() {
         </div>
       ))}
 
-      {/* 字體大小調整 */}
-      <div style={{ marginTop: 20 }}>
+      {/* 顯示設定：字體大小 + 語言 */}
+      <div style={{
+        marginTop: 20, display: 'flex', alignItems: 'center',
+        justifyContent: 'space-between', gap: 12, flexWrap: 'wrap',
+      }}>
         <FontSizeControl />
+        <LangSwitch />
       </div>
     </div>
   )
